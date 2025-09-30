@@ -4,7 +4,7 @@
   "description": "a utilty packages for LForms projects",
   "main": "index.js",
   "dependencies": {
-    "express": "^4.13.4",
+    "express": "^4.20.0",
     "express-http-proxy": "^1.0.0",
     "file-stream-rotator": "0.0.7"
   },
